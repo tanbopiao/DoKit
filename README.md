@@ -313,3 +313,13 @@ tips ： 如果使用我们滴滴优秀的开源跨端方案 [chameleon](https:/
 <img alt="Apache-2.0 license" src="https://www.apache.org/img/ASF20thAnniversary.jpg" width="128">
 
 DoKit 基于 Apache-2.0 协议进行分发和使用，更多信息参见 [协议文件](LICENSE)。
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：didi/DoKit（未归档，活跃维护（2026-11 仍有提交））
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：架构深读素材；持续跟踪上游演进
