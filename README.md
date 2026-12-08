@@ -325,3 +325,9 @@ DoKit 基于 Apache-2.0 协议进行分发和使用，更多信息参见 [协议
 - 保存定位：架构深读素材；持续跟踪上游演进
 - 保存价值：活跃维护的调试平台样本：调试组件的生产隔离设计参照
 - 利用方案：深读（调试组件生产隔离）；归外可服务化；考题已提炼
+
+
+## Preservation note
+
+This repository is a preservation fork of didi/DoKit. The upstream project remains actively maintained; this fork preserves a snapshot for study and reference. This fork keeps the code
+publicly accessible for study and reference. The original license terms apply.
